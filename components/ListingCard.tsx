@@ -39,25 +39,26 @@ export default function ListingCard({ listing }: { listing: DirectListing }) {
           alert("✅ Purchase successful!");
         },
         onError: (err) => {
+          // 🚨 IMPROVED ERROR MESSAGE 🚨
           console.error("Purchase failed:", err);
-          setError("❌ Transaction failed. Check console for details.");
+          setError(err.message || "❌ Transaction failed. Check console for details.");
         },
       });
-    } catch (err) {
+    } catch (err: any) {
       console.error(err);
-      setError("Unexpected error occurred.");
+      setError(err.message || "Unexpected error occurred.");
     }
   }
 
   return (
     <div className="border rounded-lg p-4 shadow-md bg-white">
       <img
-        src={listing.asset?.image || ""}
-        alt={listing.asset?.name || "NFT"}
+        src={listing.asset.metadata?.image || ""}
+        alt={listing.asset.metadata?.name || "NFT"}
         className="w-full h-64 object-cover rounded-md"
       />
-      <h2 className="mt-2 font-semibold">{listing.asset?.name}</h2>
-      <p className="text-sm text-gray-500">{listing.asset?.description}</p>
+      <h2 className="mt-2 font-semibold">{listing.asset.metadata?.name}</h2>
+      <p className="text-sm text-gray-500">{listing.asset.metadata?.description}</p>
 
       <div className="mt-3">
         <p className="text-sm">
@@ -77,7 +78,7 @@ export default function ListingCard({ listing }: { listing: DirectListing }) {
       >
         {isPending ? "Processing..." : "Buy"}
       </button>
-
+r5r4w1
       {error && <p className="mt-2 text-red-600 text-sm">{error}</p>}
     </div>
   );
