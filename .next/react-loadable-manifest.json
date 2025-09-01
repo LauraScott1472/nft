@@ -65,11 +65,39 @@
     "id": "node_modules/thirdweb/dist/esm/extensions/erc20/write/transfer.js -> ../read/decimals.js",
     "files": []
   },
+  "node_modules/thirdweb/dist/esm/extensions/erc721/drops/write/updateMetadata.js -> ../../../../utils/ipfs.js": {
+    "id": "node_modules/thirdweb/dist/esm/extensions/erc721/drops/write/updateMetadata.js -> ../../../../utils/ipfs.js",
+    "files": []
+  },
   "node_modules/thirdweb/dist/esm/extensions/erc721/read/getNFT.js -> ../__generated__/IERC721A/read/ownerOf.js": {
     "id": "node_modules/thirdweb/dist/esm/extensions/erc721/read/getNFT.js -> ../__generated__/IERC721A/read/ownerOf.js",
     "files": [
       "static/chunks/_app-pages-browser_node_modules_thirdweb_dist_esm_extensions_erc721___generated___IERC721A_re-780d32.js"
     ]
+  },
+  "node_modules/thirdweb/dist/esm/extensions/erc721/write/mintTo.js -> ../../../storage/upload.js": {
+    "id": "node_modules/thirdweb/dist/esm/extensions/erc721/write/mintTo.js -> ../../../storage/upload.js",
+    "files": []
+  },
+  "node_modules/thirdweb/dist/esm/extensions/erc721/write/setSharedMetadata.js -> ../../../storage/upload.js": {
+    "id": "node_modules/thirdweb/dist/esm/extensions/erc721/write/setSharedMetadata.js -> ../../../storage/upload.js",
+    "files": []
+  },
+  "node_modules/thirdweb/dist/esm/extensions/erc721/write/sigMint.js -> ../../../storage/upload.js": {
+    "id": "node_modules/thirdweb/dist/esm/extensions/erc721/write/sigMint.js -> ../../../storage/upload.js",
+    "files": []
+  },
+  "node_modules/thirdweb/dist/esm/extensions/erc721/write/sigMint.js -> ../../../utils/extensions/convert-erc20-amount.js": {
+    "id": "node_modules/thirdweb/dist/esm/extensions/erc721/write/sigMint.js -> ../../../utils/extensions/convert-erc20-amount.js",
+    "files": []
+  },
+  "node_modules/thirdweb/dist/esm/extensions/erc721/write/sigMint.js -> ../../common/__generated__/IPrimarySale/read/primarySaleRecipient.js": {
+    "id": "node_modules/thirdweb/dist/esm/extensions/erc721/write/sigMint.js -> ../../common/__generated__/IPrimarySale/read/primarySaleRecipient.js",
+    "files": []
+  },
+  "node_modules/thirdweb/dist/esm/extensions/erc721/write/sigMint.js -> ../../common/__generated__/IRoyalty/read/getDefaultRoyaltyInfo.js": {
+    "id": "node_modules/thirdweb/dist/esm/extensions/erc721/write/sigMint.js -> ../../common/__generated__/IRoyalty/read/getDefaultRoyaltyInfo.js",
+    "files": []
   },
   "node_modules/thirdweb/dist/esm/extensions/marketplace/direct-listings/read/currencyPriceForListing.js -> ../../__generated__/IDirectListings/read/currencyPriceForListing.js": {
     "id": "node_modules/thirdweb/dist/esm/extensions/marketplace/direct-listings/read/currencyPriceForListing.js -> ../../__generated__/IDirectListings/read/currencyPriceForListing.js",
@@ -675,7 +703,9 @@
   },
   "node_modules/thirdweb/dist/esm/transaction/actions/encode.js -> ../../utils/encoding/helpers/concat-hex.js": {
     "id": "node_modules/thirdweb/dist/esm/transaction/actions/encode.js -> ../../utils/encoding/helpers/concat-hex.js",
-    "files": []
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_thirdweb_dist_esm_utils_encoding_helpers_concat-hex_js.js"
+    ]
   },
   "node_modules/thirdweb/dist/esm/transaction/actions/estimate-gas-cost.js -> ../../gas/estimate-l1-fee.js": {
     "id": "node_modules/thirdweb/dist/esm/transaction/actions/estimate-gas-cost.js -> ../../gas/estimate-l1-fee.js",
@@ -695,7 +725,9 @@
   },
   "node_modules/thirdweb/dist/esm/transaction/actions/estimate-gas.js -> ./encode.js": {
     "id": "node_modules/thirdweb/dist/esm/transaction/actions/estimate-gas.js -> ./encode.js",
-    "files": []
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_thirdweb_dist_esm_transaction_actions_encode_js.js"
+    ]
   },
   "node_modules/thirdweb/dist/esm/transaction/actions/gasless/send-gasless-transaction.js -> ./providers/biconomy.js": {
     "id": "node_modules/thirdweb/dist/esm/transaction/actions/gasless/send-gasless-transaction.js -> ./providers/biconomy.js",
@@ -733,7 +765,9 @@
   },
   "node_modules/thirdweb/dist/esm/transaction/actions/to-serializable-transaction.js -> ./zksync/send-eip712-transaction.js": {
     "id": "node_modules/thirdweb/dist/esm/transaction/actions/to-serializable-transaction.js -> ./zksync/send-eip712-transaction.js",
-    "files": []
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_thirdweb_dist_esm_transaction_actions_zksync_send-eip712-tran-4f36d0.js"
+    ]
   },
   "node_modules/thirdweb/dist/esm/utils/any-evm/zksync/isZkSyncChain.js -> ../../../chains/utils.js": {
     "id": "node_modules/thirdweb/dist/esm/utils/any-evm/zksync/isZkSyncChain.js -> ../../../chains/utils.js",
@@ -773,6 +807,30 @@
   },
   "node_modules/thirdweb/dist/esm/utils/extensions/drops/get-claim-params.js -> ./fetch-proofs-for-claimers.js": {
     "id": "node_modules/thirdweb/dist/esm/utils/extensions/drops/get-claim-params.js -> ./fetch-proofs-for-claimers.js",
+    "files": []
+  },
+  "node_modules/thirdweb/dist/esm/utils/extensions/drops/get-multicall-set-claim-claim-conditon-transactions.js -> ../../../extensions/common/__generated__/IContractMetadata/write/setContractURI.js": {
+    "id": "node_modules/thirdweb/dist/esm/utils/extensions/drops/get-multicall-set-claim-claim-conditon-transactions.js -> ../../../extensions/common/__generated__/IContractMetadata/write/setContractURI.js",
+    "files": []
+  },
+  "node_modules/thirdweb/dist/esm/utils/extensions/drops/get-multicall-set-claim-claim-conditon-transactions.js -> ../../../extensions/common/read/getContractMetadata.js": {
+    "id": "node_modules/thirdweb/dist/esm/utils/extensions/drops/get-multicall-set-claim-claim-conditon-transactions.js -> ../../../extensions/common/read/getContractMetadata.js",
+    "files": []
+  },
+  "node_modules/thirdweb/dist/esm/utils/extensions/drops/get-multicall-set-claim-claim-conditon-transactions.js -> ../../../extensions/erc1155/__generated__/IDrop1155/write/setClaimConditions.js": {
+    "id": "node_modules/thirdweb/dist/esm/utils/extensions/drops/get-multicall-set-claim-claim-conditon-transactions.js -> ../../../extensions/erc1155/__generated__/IDrop1155/write/setClaimConditions.js",
+    "files": []
+  },
+  "node_modules/thirdweb/dist/esm/utils/extensions/drops/get-multicall-set-claim-claim-conditon-transactions.js -> ../../../extensions/erc1155/__generated__/IDropSinglePhase1155/write/setClaimConditions.js": {
+    "id": "node_modules/thirdweb/dist/esm/utils/extensions/drops/get-multicall-set-claim-claim-conditon-transactions.js -> ../../../extensions/erc1155/__generated__/IDropSinglePhase1155/write/setClaimConditions.js",
+    "files": []
+  },
+  "node_modules/thirdweb/dist/esm/utils/extensions/drops/get-multicall-set-claim-claim-conditon-transactions.js -> ../../../extensions/erc721/__generated__/IDrop/write/setClaimConditions.js": {
+    "id": "node_modules/thirdweb/dist/esm/utils/extensions/drops/get-multicall-set-claim-claim-conditon-transactions.js -> ../../../extensions/erc721/__generated__/IDrop/write/setClaimConditions.js",
+    "files": []
+  },
+  "node_modules/thirdweb/dist/esm/utils/extensions/drops/get-multicall-set-claim-claim-conditon-transactions.js -> ../../../extensions/erc721/__generated__/IDropSinglePhase/write/setClaimConditions.js": {
+    "id": "node_modules/thirdweb/dist/esm/utils/extensions/drops/get-multicall-set-claim-claim-conditon-transactions.js -> ../../../extensions/erc721/__generated__/IDropSinglePhase/write/setClaimConditions.js",
     "files": []
   },
   "node_modules/thirdweb/dist/esm/utils/extensions/drops/hash-entry.js -> ../../../contract/contract.js": {
